@@ -5,7 +5,7 @@
 - 🎯 QA Sênior com experiência em testes manuais e automatizados  
 - 💻 Atuo com testes Web, API e Mobile  
 - ❤️ Apaixonada por compartilhar conhecimento na área de Qualidade de Software  
-- 🔗 Acompanhe conteúdos gratuitos no meu site: [karolqualitylab.com](https://karolqualitylab.com/)
+- 🔗 Acompanhe conteúdos gratuitos no meu site: https://karol-s-quality-lab-builder-mpu12vi2z6hwwdjm.hostingersite.com/
 - 💓 Sou apaixonada por qualidade, curiosa por natureza e movida por desafios que exigem análise crítica e pensamento estratégico.  
 
 ---
